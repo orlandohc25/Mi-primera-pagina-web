@@ -1,0 +1,277 @@
+/* ===== Estilos generales ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 6%; 
+    padding: 0.3%;
+/*  display: ; */
+    background-color: #004d66;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+/* ===== Encabezado ===== */
+#color_email {
+    text-decoration-line: underline;
+    color: rgb(168, 163, 163);    
+}
+
+header {
+/*  width: 100%; */
+    background-color: #004d66;
+    color: white;
+    padding: 0.5em;
+    text-align: left;
+    position: relative;
+    
+}
+
+.foto-perfil {
+    width: 150px;
+    height: 180px;
+    border-radius: 10%;
+    object-fit: cover;
+    opacity: 0;
+    transform: translateY(-100px);
+    animation: fadeIn 2.5s ease forwards;
+    position: absolute;
+    right: 20px;
+    top: 0px;
+    
+}
+
+img {
+    position: relative;
+    float: right;
+    box-shadow: 0 2px 5px;
+    margin: 3px;
+    border-radius: 10px;
+    border-color: black;
+}
+
+/* DECORACION DEL LINK */
+a:hover{
+    color: red;
+    text-decoration: none;
+}
+
+/* Animación de entrada suave */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+header h1, header p {
+    margin: 5px 0;
+}
+
+/* ===== Menú de navegación ===== */
+nav {
+    position: sticky;
+    top: 0%;
+    width: 100%;
+    background-color: #006680;
+    color: white;
+    padding: 10px 0px 10px;
+    z-index: 1000;
+    box-shadow: 0 2px 5px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: ruby-text-container;
+    
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+nav ul li a:hover {
+    text-decoration: none;
+    background-color: rgb(189, 237, 255);
+    border-radius: 5px;
+    padding: 7px;
+    font-family: Condensed;
+}
+
+/* ===== Barra lateral ===== */
+aside h3 {
+    font-style: italic;
+}
+
+aside {
+    width: 205px;
+/*  background-color: #e6f7ff; */
+    padding: 0.5em;
+    position: sticky;
+    top: 0px;
+    left: 1em;
+    height: 0px;
+    
+}
+
+aside section {
+    margin-bottom: 10px;
+    background: rgb(238, 225, 227);
+    padding: 20px;
+    left: 2%;
+    top: 29px;
+    
+}
+
+aside section h5 {
+    margin-top: 0.3px;
+    text-align: left;
+    padding: 0.1%;
+    margin-bottom: 1px;
+    margin: 1px 0;
+}
+
+aside a {
+    display: block;
+    margin: 3px 0;
+    color: #004d66;
+    text-decoration: none;
+}
+
+aside a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Contenido principal ===== */
+main {
+    margin-left: 5px;
+    padding: 20px;
+    width: calc(100% - 220px);
+}
+
+section {
+    margin-bottom: 10px;
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px;
+    border: 0.2px dotted;
+    position: relative;
+    left: 20%;
+/*    display: flexbox; /* nueva */
+}
+
+section h2 {
+    color: #004d66;
+}
+
+/* ===== Tablas ===== */
+table {
+    width: 100%;
+    border: 0;
+}
+
+table th {
+    background-color: #004d66;
+    color: white;
+    padding: 8px;
+    text-align: center;
+}
+
+table td {
+    border: 1px solid #9c8989;
+    padding: 8px;
+    background-color: #f6f1f1;
+}
+
+
+/* ===== Formulario ===== */
+form {
+    max-width: 410px;
+    margin: auto;
+    background-color: #eeebeb;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+fieldset {
+    border: 0.2px solid;
+    padding: 15px;
+}
+
+legend {
+    font-weight: bold;
+    font-style: italic;
+}
+
+input {
+    width: 100%;
+    padding: 2px;
+}
+
+textarea {
+    border: ipx solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    padding-left: 3px;
+    padding-top: 2px;
+    padding-right: 2px;
+}
+input, select, textarea, button {
+    margin-top: 8px; 
+/*    border: 1px solid; */
+    border-radius: 4px;
+    border: ipx solid #ccc; 
+}
+
+button {
+    background-color: #004d66;
+    color: white;
+    cursor: pointer;
+    width: 20%;
+    margin: auto;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #006680;
+}
+
+/* ===== Pie de página ===== */
+footer {
+    background-color: #004d66;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* ===== Diseño responsivo ===== */
+@media (max-width: 768px) {
+    aside {
+        display: none;
+    }
+    main {
+        margin-left: 0;
+        width: 100%;
+    }
+    .header-content {
+        text-align: center;
+    }
+}
